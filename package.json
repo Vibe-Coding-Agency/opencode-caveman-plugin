@@ -1,7 +1,7 @@
 {
-  "name": "opencode-caveman-plugin",
+  "name": "@vibecodingagency/opencode-caveman-plugin",
   "version": "1.0.0",
-  "description": "OpenCode plugin that adds a 'Caveman mode' toggle per project — aggressive language compression with preserved technical accuracy",
+  "description": "OpenCode plugin that adds a 'Caveman mode' toggle per project \u2014 aggressive language compression with preserved technical accuracy",
   "main": "dist/caveman.js",
   "types": "dist/caveman.d.ts",
   "scripts": {
@@ -16,7 +16,7 @@
     "compression",
     "token-optimization"
   ],
-  "author": "",
+  "author": "Vibe Coding Agency <engineering@vibecodingagency.com>",
   "license": "MIT",
   "devDependencies": {
     "@types/node": "^26.1.0",
@@ -27,10 +27,13 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/awdemos/opencode-caveman-plugin.git"
+    "url": "https://github.com/Vibe-Coding-Agency/opencode-caveman-plugin.git"
   },
   "bugs": {
-    "url": "https://github.com/awdemos/opencode-caveman-plugin/issues"
+    "url": "https://github.com/Vibe-Coding-Agency/opencode-caveman-plugin/issues"
   },
-  "homepage": "https://github.com/awdemos/opencode-caveman-plugin#readme"
+  "homepage": "https://github.com/Vibe-Coding-Agency/opencode-caveman-plugin#readme",
+  "publishConfig": {
+    "access": "restricted"
+  }
 }
