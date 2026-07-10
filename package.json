@@ -19,7 +19,7 @@
   "author": "Vibe Coding Agency <engineering@vibecodingagency.com>",
   "license": "MIT",
   "devDependencies": {
-    "@types/node": "^26.1.0",
+    "@types/node": "^26.1.1",
     "typescript": "^5.4.0"
   },
   "peerDependencies": {
