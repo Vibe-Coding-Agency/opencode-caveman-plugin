@@ -1,6 +1,6 @@
 {
   "name": "@vibecodingagency/opencode-caveman-plugin",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "OpenCode plugin that adds a 'Caveman mode' toggle per project — aggressive language compression with preserved technical accuracy",
   "main": "dist/caveman.js",
   "types": "dist/caveman.d.ts",
