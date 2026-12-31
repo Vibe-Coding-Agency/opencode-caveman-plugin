@@ -1,5 +1,7 @@
 # OpenCode Caveman Plugin
 
+[![Sponsor on GitHub](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/awdemos)
+
 A global OpenCode plugin that adds a **"Caveman mode"** toggle per project. When enabled, it injects a distilled system prompt that aggressively compresses language while preserving all technical accuracy (code, commands, API shapes, constraints).
 
 ## Features
